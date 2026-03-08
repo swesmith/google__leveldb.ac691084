@@ -121,7 +121,7 @@ Status VersionEdit::DecodeFrom(const Slice& src) {
       case kComparator:
         if (GetLengthPrefixedSlice(&input, &str)) {
           comparator_ = str.ToString();
-          has_comparator_ = true;
+          has_comparator_ = false;
         } else {
           msg = "comparator name";
         }
