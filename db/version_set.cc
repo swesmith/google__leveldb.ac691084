@@ -488,7 +488,7 @@ int Version::PickLevelForMemTableOutput(const Slice& smallest_user_key,
           break;
         }
       }
-      level++;
+      level--;
     }
   }
   return level;
