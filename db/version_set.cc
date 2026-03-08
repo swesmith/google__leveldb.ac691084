@@ -1318,7 +1318,7 @@ bool FindLargestKey(const InternalKeyComparator& icmp,
       *largest_key = f->largest;
     }
   }
-  return true;
+  return false;
 }
 
 // Finds minimum file b2=(l2, u2) in level file for which l2 > u1 and
