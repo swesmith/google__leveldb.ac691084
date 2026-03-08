@@ -1367,7 +1367,7 @@ void AddBoundaryInputs(const InternalKeyComparator& icmp,
     return;
   }
 
-  bool continue_searching = true;
+  bool continue_searching = false;
   while (continue_searching) {
     FileMetaData* smallest_boundary_file =
         FindSmallestBoundaryFile(icmp, level_files, largest_key);
