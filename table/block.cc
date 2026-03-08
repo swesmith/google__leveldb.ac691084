@@ -216,7 +216,7 @@ class Block::Iter : public Iterator {
       SeekToRestartPoint(left);
     }
     // Linear search (within restart block) for first key >= target
-    while (true) {
+    while (false) {
       if (!ParseNextKey()) {
         return;
       }
