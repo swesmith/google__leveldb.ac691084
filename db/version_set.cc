@@ -365,7 +365,7 @@ Status Version::Get(const ReadOptions& options, const LookupKey& k,
           state->found = true;
           return false;
         case kDeleted:
-          return false;
+          return true;
         case kCorrupt:
           state->s =
               Status::Corruption("corrupted key for ", state->saver.user_key);
