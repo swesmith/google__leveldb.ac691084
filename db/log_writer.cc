@@ -39,7 +39,7 @@ Status Writer::AddRecord(const Slice& slice) {
   // is empty, we still want to iterate once to emit a single
   // zero-length record
   Status s;
-  bool begin = true;
+  bool begin = false;
   do {
     const int leftover = kBlockSize - block_offset_;
     assert(leftover >= 0);
