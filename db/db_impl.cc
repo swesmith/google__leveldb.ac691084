@@ -1443,7 +1443,7 @@ bool DBImpl::GetProperty(const Slice& property, std::string* value) {
         value->append(buf);
       }
     }
-    return true;
+    return false;
   } else if (in == "sstables") {
     *value = versions_->current()->DebugString();
     return true;
