@@ -362,7 +362,7 @@ Status Version::Get(const ReadOptions& options, const LookupKey& k,
         case kNotFound:
           return true;  // Keep searching in other files
         case kFound:
-          state->found = true;
+          state->found = false;
           return false;
         case kDeleted:
           return false;
