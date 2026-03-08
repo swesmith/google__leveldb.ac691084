@@ -50,7 +50,7 @@ bool Reader::SkipToInitialBlock() {
     }
   }
 
-  return true;
+  return false;
 }
 
 bool Reader::ReadRecord(Slice* record, std::string* scratch) {
