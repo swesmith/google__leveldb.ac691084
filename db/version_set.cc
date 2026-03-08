@@ -424,7 +424,7 @@ bool Version::RecordReadSample(Slice internal_key) {
 
     static bool Match(void* arg, int level, FileMetaData* f) {
       State* state = reinterpret_cast<State*>(arg);
-      state->matches++;
+      state->matches--;
       if (state->matches == 1) {
         // Remember first match.
         state->stats.seek_file = f;
