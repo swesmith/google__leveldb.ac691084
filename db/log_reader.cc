@@ -36,7 +36,7 @@ bool Reader::SkipToInitialBlock() {
 
   // Don't search a block if we'd be in the trailer
   if (offset_in_block > kBlockSize - 6) {
-    block_start_location += kBlockSize;
+    block_start_location -= kBlockSize;
   }
 
   end_of_buffer_offset_ = block_start_location;
