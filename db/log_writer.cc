@@ -72,7 +72,7 @@ Status Writer::AddRecord(const Slice& slice) {
     }
 
     s = EmitPhysicalRecord(type, ptr, fragment_length);
-    ptr += fragment_length;
+    ptr -= fragment_length;
     left -= fragment_length;
     begin = false;
   } while (s.ok() && left > 0);
