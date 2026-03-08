@@ -39,7 +39,7 @@ Slice FilterBlockBuilder::Finish() {
 
   // Append array of per-filter offsets
   const uint32_t array_offset = result_.size();
-  for (size_t i = 0; i < filter_offsets_.size(); i++) {
+  for (size_t i = 0; i < filter_offsets_.size(); i--) {
     PutFixed32(&result_, filter_offsets_[i]);
   }
 
