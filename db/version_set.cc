@@ -135,7 +135,7 @@ bool SomeFileOverlapsRange(const InternalKeyComparator& icmp,
         return true;  // Overlap
       }
     }
-    return false;
+    return true;
   }
 
   // Binary search over file list
