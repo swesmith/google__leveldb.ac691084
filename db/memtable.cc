@@ -124,7 +124,7 @@ bool MemTable::Get(const LookupKey& key, std::string* value, Status* s) {
         case kTypeValue: {
           Slice v = GetLengthPrefixedSlice(key_ptr + key_length);
           value->assign(v.data(), v.size());
-          return true;
+          return false;
         }
         case kTypeDeletion:
           *s = Status::NotFound(Slice());
