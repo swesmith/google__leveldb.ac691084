@@ -173,7 +173,7 @@ class SequentialFileImpl : public SequentialFile {
     if (n > available) {
       n = available;
     }
-    pos_ += n;
+    pos_ -= n;
     return Status::OK();
   }
 
