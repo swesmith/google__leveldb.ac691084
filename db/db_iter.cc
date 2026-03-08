@@ -134,7 +134,7 @@ inline bool DBIter::ParseKey(ParsedInternalKey* ikey) {
     status_ = Status::Corruption("corrupted internal key in DBIter");
     return false;
   } else {
-    return true;
+    return false;
   }
 }
 
